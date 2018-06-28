@@ -8,7 +8,7 @@
 
 Name:           %{?scl_prefix}nodejs-ansicolors
 Version:        0.3.2
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Functions that surround a string with ansicolor codes so it prints in color.
 Url:            https://github.com/thlorenz/ansicolors
 Source0:        http://registry.npmjs.org/ansicolors/-/ansicolors-0.3.2.tgz
@@ -37,6 +37,9 @@ cp -pr ansicolors.js package.json %{buildroot}%{nodejs_sitelib}/ansicolors
 %doc README.md LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.3.2-4
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Mon Jan 16 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.3.2-3
 - Clean up
 
